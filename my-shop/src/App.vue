@@ -1,17 +1,49 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <div id="app">
+    <ProductCard
+      name="Українська вишиванка"
+      description="Стильна вишиванка з традиційними орнаментами."
+      :price="1500"
+      image="
+https://example.com/vyshyvanka.jpg
+"
+    />
+  </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import ProductCard from './components/ProductCard.vue';
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    ProductCard
   }
+};
+</script>
+
+<style>
+#app {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
 }
+</style> 
+<template>
+  <div id="app">
+    <ProductList />
+  </div>
+</template>
+
+<script>
+import ProductList from './components/ProductList.vue';
+
+export default {
+  name: 'App',
+  components: {
+    ProductList
+  }
+};
 </script>
 
 <style>
@@ -23,4 +55,4 @@ export default {
   color: #2c3e50;
   margin-top: 60px;
 }
-</style>
+</style> 
